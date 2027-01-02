@@ -38,13 +38,8 @@
                             <div class="entry">
                                 <span class="value">7</span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                19
-                                <div class="bottom">Dec.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 20
+                                <div class="bottom">Dec.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -107,6 +102,11 @@
                                 1
                                 <div class="bottom">Jan.</div>
                             </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
+                                2
+                            </div>
                         </div>
                     </section>
                     <section class="column chart">
@@ -115,13 +115,8 @@
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
-                                19
-                                <div class="bottom">Dec.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 20
+                                <div class="bottom">Dec.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -184,6 +179,11 @@
                                 1
                                 <div class="bottom">Jan.</div>
                             </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
+                                2
+                            </div>
                         </div>
                     </section>
                 </div>
@@ -203,14 +203,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="165.27178325937888" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="165.27178325937888" y="0" width="147.3938510976615" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="312.66563435704035" y="0" width="112.87467150631178" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="425.54030586335216" y="0" width="26.725946769453625" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="452.2662526328058" y="0" width="4.981587703305333" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="457.2478403361111" y="0" width="2.5266000105450983" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="459.77444034665615" y="0" width="0.11960916535546695" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="459.89404951201163" y="0" width="0.10595048798830049" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="163.78914529267934" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="163.78914529267934" y="0" width="150.4180756457162" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="314.20722093839555" y="0" width="111.69364304625333" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="425.9008639846489" y="0" width="26.44630827008517" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="452.347172254734" y="0" width="4.929464434414562" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="457.2766366891486" y="0" width="2.500163729669889" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="459.7768004188185" y="0" width="0.11835767264693005" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="459.8951580914655" y="0" width="0.10484190853463388" height="8" fill="#C1F12E"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
